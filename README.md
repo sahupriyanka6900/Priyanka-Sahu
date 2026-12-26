@@ -1,2 +1,7 @@
 # Priyanka-Sahu
-CSE Undergrad | Aspiring Software Developer Learning Data Structures, Algorithms, and Web Development. Building projects one commit at a time.
+💻 4th Year CSE Student | Learning Python, C++, & Web Dev
+🚀  Full-Stack Developer in the making 
+🌱 Currently building my coding fundamentals and solving DSA problems
+🤝 Open to collaborating on beginner-friendly open-source projects.
+📫 Reach me at: [sahupriyanka6900@gmail.com]
+  
